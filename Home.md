@@ -28,3 +28,4 @@ So, as you can see, there are a lot of ideas to implement. A release date is not
 ## Other things to say
 
 We appreciate every kind of help, suggestions and constructive feedback. If you want to take part in the development, you are wholeheartedly welcome!
+HoHoMa in its main idea is more than just "MyPurchase". The main idea is to create something like a mini-ERP-system for your own household, fitting in one App. I know, that this is a very big challenge but I am looking forward to work on this idea for a long time. So stay tuned, to get information on other apps that might follow (or new features that get integrated into this initial app)!
